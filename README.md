@@ -172,3 +172,4 @@ PatitoIA/
 - MACIAS RONQUILLO DAVIS ALEXANDER
 
 Proyecto académico desarrollado utilizando LangChain, Google Gemini, ChromaDB y FastAPI.
+# Link del video: https://drive.google.com/file/d/1VyzntL_tY5cQHmeUP_ObZOvvr7OvFIZ5/view?usp=sharing
