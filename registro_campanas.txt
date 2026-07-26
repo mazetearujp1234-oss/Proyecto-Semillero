@@ -1,0 +1,52 @@
+============================================================
+ID: CAMP-20260724-A59890
+Fecha: 2026-07-24 15:22:58
+nombre: Campaña Instagram Julio
+objetivo: leads
+canal: Instagram
+publico: 25 a 35 años
+presupuesto: 800
+fecha_inicio: 2026-07-01
+fecha_fin: 2026-07-15
+consentimiento: 
+============================================================
+
+============================================================
+ID: CAMP-20260725-83DE7D
+Fecha: 2026-07-25 13:20:05
+nombre: john
+objetivo: dirigir
+canal: Facebook
+publico: Mayores de edad
+presupuesto: 565
+fecha_inicio: 2026-07-01
+fecha_fin: 2026-07-15
+consentimiento: si
+============================================================
+
+============================================================
+ID: CAMP-20260725-5ED9B6
+Fecha: 2026-07-25 15:41:21
+nombre: mipc
+objetivo: animar
+canal: instagram
+publico: Jovenes
+presupuesto: 556
+fecha_inicio: 2026-07-01
+fecha_fin: 2026-07-15
+consentimiento: Sí
+============================================================
+
+============================================================
+ID: CAMP-20260725-D8B12C
+Fecha: 2026-07-25 16:11:39
+nombre: campaña verano
+objetivo: ventas
+canal: facebook
+publico: jovenes
+presupuesto: 565
+fecha_inicio: 2026-07-01
+fecha_fin: 2026-07-05
+consentimiento: Sí
+============================================================
+
